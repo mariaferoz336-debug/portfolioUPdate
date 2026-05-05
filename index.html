@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Maria Feroz — Full Stack Developer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ── NAV ── -->
+  <nav id="navbar">
+    <a href="#hero" class="nav-logo">Maria Feroz<span>.</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#services" class="nav-link">Services</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section id="hero">
+    <div class="hero-left">
+      <div class="hero-tag">Available for freelance &amp; full-time</div>
+      <h1 class="hero-name">Maria<br><em>Feroz</em></h1>
+      <p class="hero-title">Full Stack Developer &amp; App Architect</p>
+      <p class="hero-desc">
+        I design and build seamless digital experiences — from elegant frontends to robust backends — turning complex ideas into intuitive, high-performance products.
+      </p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn-primary">Hire Me</a>
+        <a href="#skills" class="btn-outline">View My Work</a>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="hero-blob"></div>
+      <div class="hero-card">
+        <div class="hero-avatar">
+          <span class="hero-avatar-initials">MF</span>
+        </div>
+        <div class="hero-card-name">Maria Feroz</div>
+        <div class="hero-card-role">Full Stack · App Dev</div>
+        <div class="hero-status">
+          <span class="status-dot"></span> Open to work
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-bg-text">Developer</div>
+  </section>
+
+  <!-- ── ABOUT ── -->
+  <section id="about">
+    <div class="about-grid">
+      <div class="about-visual reveal">
+        <div class="about-shape">
+          <div class="about-initials">MF</div>
+        </div>
+        <div class="about-badge">
+          BS in<br>Information<br>Technology
+        </div>
+      </div>
+
+      <div class="about-content reveal">
+        <div class="section-tag">Who I am</div>
+        <h2 class="section-title">Crafting digital<br><em>experiences</em> with purpose</h2>
+
+        <p>I'm Maria Feroz, a passionate Full Stack Developer with a BS in Information Technology and a deep love for building products that are both beautifully designed and technically sound. I thrive at the intersection of clean code and thoughtful UX.</p>
+        <p>With hands-on experience across the full development spectrum — from designing pixel-perfect interfaces to architecting scalable server-side systems — I bring ideas to life end-to-end.</p>
+        <p>I believe great software isn't just functional — it should feel effortless to use. Every project I take on is driven by curiosity, attention to detail, and a genuine commitment to quality.</p>
+
+        <div class="about-highlights">
+          <div class="highlight-item">
+            <span class="highlight-num counter" data-target="10">0</span><span class="highlight-num" style="color:var(--rose)">+</span>
+            <span class="highlight-label">Projects Built</span>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-num counter" data-target="3">0</span><span class="highlight-num" style="color:var(--rose)">+</span>
+            <span class="highlight-label">Years Learning</span>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-num counter" data-target="2">0</span>
+            <span class="highlight-label">Domains</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SKILLS ── -->
+  <section id="skills">
+    <div class="section-tag">What I know</div>
+    <h2 class="section-title">Technical <em>Skills</em></h2>
+    <div class="skills-intro">
+      <p>A curated toolkit built through real projects — spanning frontend elegance, backend power, and mobile development.</p>
+    </div>
+
+    <!-- Filter buttons -->
+    <div class="skills-filter">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="frontend">Frontend</button>
+      <button class="filter-btn" data-filter="backend">Backend</button>
+      <button class="filter-btn" data-filter="mobile">Mobile</button>
+      <button class="filter-btn" data-filter="tools">Tools</button>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill-card reveal" data-category="frontend">
+        <div class="skill-icon">🎨</div>
+        <div class="skill-category">Frontend Development</div>
+        <div class="skill-tags">
+          <span class="tag">HTML5</span>
+          <span class="tag">CSS3</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">React.js</span>
+          <span class="tag">Tailwind CSS</span>
+          <span class="tag">Bootstrap</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal" data-category="backend">
+        <div class="skill-icon">⚙️</div>
+        <div class="skill-category">Backend Development</div>
+        <div class="skill-tags">
+          <span class="tag">Node.js</span>
+          <span class="tag">Express.js</span>
+          <span class="tag">Python</span>
+          <span class="tag">REST APIs</span>
+          <span class="tag">PHP</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal" data-category="backend">
+        <div class="skill-icon">🗄️</div>
+        <div class="skill-category">Databases</div>
+        <div class="skill-tags">
+          <span class="tag">MongoDB</span>
+          <span class="tag">MySQL</span>
+          <span class="tag">Firebase</span>
+          <span class="tag">PostgreSQL</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal" data-category="mobile">
+        <div class="skill-icon">📱</div>
+        <div class="skill-category">App Development</div>
+        <div class="skill-tags">
+          <span class="tag">React Native</span>
+          <span class="tag">Flutter</span>
+          <span class="tag">Android</span>
+          <span class="tag">iOS</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal" data-category="tools">
+        <div class="skill-icon">🔧</div>
+        <div class="skill-category">Tools &amp; DevOps</div>
+        <div class="skill-tags">
+          <span class="tag">Git &amp; GitHub</span>
+          <span class="tag">VS Code</span>
+          <span class="tag">Postman</span>
+          <span class="tag">Figma</span>
+          <span class="tag">Docker</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal" data-category="frontend">
+        <div class="skill-icon">💡</div>
+        <div class="skill-category">Core Concepts</div>
+        <div class="skill-tags">
+          <span class="tag">OOP</span>
+          <span class="tag">Data Structures</span>
+          <span class="tag">Agile</span>
+          <span class="tag">UI/UX Principles</span>
+          <span class="tag">MVC</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SERVICES ── -->
+  <section id="services">
+    <div class="section-tag">What I offer</div>
+    <h2 class="section-title">My <em>Services</em></h2>
+
+    <div class="services-grid">
+      <div class="service-item reveal">
+        <div class="service-num">01</div>
+        <div class="service-name">Web Design &amp; Development</div>
+        <p class="service-desc">Pixel-perfect, responsive websites built with modern HTML, CSS, and JavaScript. From landing pages to complex web applications.</p>
+      </div>
+      <div class="service-item reveal">
+        <div class="service-num">02</div>
+        <div class="service-name">Full Stack Applications</div>
+        <p class="service-desc">End-to-end web solutions with React frontends, Node.js backends, and scalable database architectures that grow with your needs.</p>
+      </div>
+      <div class="service-item reveal">
+        <div class="service-num">03</div>
+        <div class="service-name">Mobile App Development</div>
+        <p class="service-desc">Cross-platform mobile apps using React Native and Flutter that deliver native performance on both iOS and Android platforms.</p>
+      </div>
+      <div class="service-item reveal">
+        <div class="service-num">04</div>
+        <div class="service-name">API Design &amp; Integration</div>
+        <p class="service-desc">Clean RESTful API design and third-party integrations — payment gateways, authentication systems, and external data services.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section id="contact">
+    <div class="contact-grid">
+      <div class="contact-left reveal">
+        <div class="section-tag">Get in touch</div>
+        <h2 class="section-title">Let's build<br>something <em>great</em></h2>
+        <p>Have a project in mind, a role to fill, or just want to say hello? My inbox is always open. I typically respond within 24 hours.</p>
+
+        <ul class="contact-info-list">
+          <li>
+            <div class="ci-icon">✉</div>
+            <a href="mailto:mariaferoz1204@gmail.com">mariaferoz1204@gmail.com</a>
+          </li>
+          <li>
+            <div class="ci-icon">🎓</div>
+            <span>BS Information Technology</span>
+          </li>
+          <li>
+            <div class="ci-icon">📍</div>
+            <span>Pakistan</span>
+          </li>
+          <li>
+            <div class="ci-icon">💼</div>
+            <span>Full Stack &amp; App Development</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="contact-form reveal" id="contactForm">
+        <div class="form-group">
+          <label for="nameInput">Your Name</label>
+          <input type="text" id="nameInput" placeholder="e.g. Ahmed Khan…" autocomplete="off"/>
+          <span class="field-error" id="nameError"></span>
+        </div>
+        <div class="form-group">
+          <label for="emailInput">Email Address</label>
+          <input type="email" id="emailInput" placeholder="id@example.com" autocomplete="off"/>
+          <span class="field-error" id="emailError"></span>
+        </div>
+        <div class="form-group">
+          <label for="subjectInput">Subject</label>
+          <input type="text" id="subjectInput" placeholder="Project inquiry, collaboration…" autocomplete="off"/>
+          <span class="field-error" id="subjectError"></span>
+        </div>
+        <div class="form-group">
+          <label for="messageInput">Message</label>
+          <textarea id="messageInput" placeholder="Tell me about your project or idea…"></textarea>
+          <span class="field-error" id="messageError"></span>
+          <span class="char-count" id="charCount">0 / 500</span>
+        </div>
+        <button class="btn-primary" id="submitBtn" type="button">Send Message</button>
+        <div class="form-success" id="formSuccess">
+          <span>✓</span> Message sent! I'll get back to you within 24 hours.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <div class="footer-logo">Maria Feroz</div>
+    <span>© 2025 Maria Feroz. All rights reserved.</span>
+    <ul class="footer-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
